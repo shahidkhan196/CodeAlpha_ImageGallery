@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gallery-container">
+        <header>
+            <h1>Visual Portfolio</h1>
+            <p>A curated collection of modern photography</p>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="architecture">Architecture</button>
+                <button class="filter-btn" data-filter="tech">Technology</button>
+                <button class="filter-btn" data-filter="people">People</button>
+            </div>
+        </header>
+
+        <main class="gallery-grid" id="galleryGrid">
+            <!-- Nature -->
+            <div class="gallery-item" data-category="nature" data-src="images/nature.jpg" data-title="Serene Mountain Lake" data-desc="A tranquil sunset over alpine waters.">
+                <img src="images/nature.jpg" alt="Nature">
+                <div class="item-overlay">
+                    <span class="category-tag">Nature</span>
+                    <h3>Serene Mountain Lake</h3>
+                </div>
+            </div>
+            <!-- Architecture -->
+            <div class="gallery-item" data-category="architecture" data-src="images/architecture.jpg" data-title="Futuristic Cityscape" data-desc="Illuminated glass skyscrapers at night.">
+                <img src="images/architecture.jpg" alt="Architecture">
+                <div class="item-overlay">
+                    <span class="category-tag">Architecture</span>
+                    <h3>Futuristic Cityscape</h3>
+                </div>
+            </div>
+            <!-- Tech -->
+            <div class="gallery-item" data-category="tech" data-src="images/tech.jpg" data-title="Neon Workspace" data-desc="A sleek cyberpunk gaming and development setup.">
+                <img src="images/tech.jpg" alt="Technology">
+                <div class="item-overlay">
+                    <span class="category-tag">Technology</span>
+                    <h3>Neon Workspace</h3>
+                </div>
+            </div>
+            <!-- People -->
+            <div class="gallery-item" data-category="people" data-src="images/people.jpg" data-title="Vibrant Portrait" data-desc="A cheerful portrait illuminated by colorful street neon.">
+                <img src="images/people.jpg" alt="People">
+                <div class="item-overlay">
+                    <span class="category-tag">People</span>
+                    <h3>Vibrant Portrait</h3>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn" id="closeBtn">&times;</span>
+        <button class="nav-btn prev-btn" id="prevBtn">&#10094;</button>
+        <button class="nav-btn next-btn" id="nextBtn">&#10095;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Lightbox View">
+            <div class="lightbox-caption">
+                <h3 id="captionTitle">Title</h3>
+                <p id="captionDesc">Description</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
